@@ -1,0 +1,21 @@
+@define-color accent_color #bcd4f1;
+@define-color accent_fg_color #112646;
+@define-color accent_bg_color #bcd4f1;
+@define-color window_bg_color #090e16;
+@define-color window_fg_color #c9daed;
+@define-color headerbar_bg_color #06090e;
+@define-color headerbar_fg_color #c9daed;
+@define-color popover_bg_color #06090e;
+@define-color popover_fg_color #c9daed;
+@define-color view_bg_color #090e16;
+@define-color view_fg_color #c9daed;
+@define-color card_bg_color #090e16;
+@define-color card_fg_color #c9daed;
+@define-color sidebar_bg_color @window_bg_color;
+@define-color sidebar_fg_color @window_fg_color;
+@define-color sidebar_border_color @window_bg_color;
+@define-color sidebar_backdrop_color @window_bg_color;
+@define-color theme_selected_bg_color alpha(@accent_color, 0.15);
+@define-color theme_selected_fg_color @primary;
+
+@import "thunar.css";

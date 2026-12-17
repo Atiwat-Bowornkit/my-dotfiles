@@ -1,0 +1,25 @@
+# secrets
+*token*
+*secret*
+*.key
+*.pem
+.env*
+.git-credentials
+.ssh/
+.gnupg/
+.aws/
+# cache / junk
+*.log
+.cache/
+**/Cache/
+**/GPUCache/
+**/Code Cache/
+**/node_modules/
+# backups / nested repos (restorable from upstream)
+*.bak
+*.bak.*
+config/quickshell/caelestia.bak*/
+local-share/
+local-state/
+config/gtk-4.0/assets
+config/gtk-4.0/gtk-dark.css
